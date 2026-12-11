@@ -1,0 +1,14 @@
+{
+  "name": "auth-demo-client",
+  "version": "1.0.0",
+  "description": "Aplicacao cliente de demonstracao conectada ao Auth System via OAuth2 PKCE",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["auth", "oauth2", "pkce", "demo"],
+  "author": "",
+  "license": "ISC"
+}
